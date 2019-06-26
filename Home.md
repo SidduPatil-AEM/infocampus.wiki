@@ -15,7 +15,7 @@ Anisble  -->  https://github.com/sshahapu
 Table Jquery Plugin --> https://datatables.net/
 
 Angular Modules
-1.Bootstarp     -> npm install ngx-bootstrap bootstrap --save
+1.Bootstarp     -> npm install ngx-bootstrap bootstrap --save/npm install bootstarp3 
 2.Pagination    -> npm install ngx-pagination --save
 3.Router          
 4.Search        -> npm i ng2-search-filter --save
