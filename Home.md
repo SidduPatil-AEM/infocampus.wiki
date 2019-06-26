@@ -11,3 +11,5 @@ Unix(Os) - Naresh Technoligies - https://www.youtube.com/watch?v=_OHi608AbeA&lis
 Web Hosting -- https://www.netlify.com/ and https://www.hostgator.in/
 
 Anisble  -->  https://github.com/sshahapu
+
+Table Jquery Plugin --> https://datatables.net/
