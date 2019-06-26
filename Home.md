@@ -13,3 +13,10 @@ Web Hosting -- https://www.netlify.com/ and https://www.hostgator.in/
 Anisble  -->  https://github.com/sshahapu
 
 Table Jquery Plugin --> https://datatables.net/
+
+Angular Modules
+1.Bootstarp     -> npm install ngx-bootstrap bootstrap --save
+2.Pagination    -> npm install ngx-pagination --save
+3.Router          
+4.Search        -> npm i ng2-search-filter --save
+
