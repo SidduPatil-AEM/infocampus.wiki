@@ -20,3 +20,4 @@ Angular Modules
 3.Router          
 4.Search        -> npm i ng2-search-filter --save
 
+PHP Projects -> https://www.phptpoint.com/project
